@@ -1,8 +1,8 @@
 {
   "redirects": [
     {
-      "source": "/:path*",
-      "destination": "https://www.ahiyantra.com/:path*",
+      "source": "/(.*)",
+      "destination": "https://www.ahiyantra.com/$1",
       "permanent": true
     }
   ]
