@@ -1,0 +1,21 @@
+# Store every text file with LF line endings and check it out with LF on macOS, Linux and Windows alike. This overrides core.autocrlf, so git on Windows stops printing the harmless "LF will be replaced by CRLF" warnings and diffs never show whole-file line-ending changes.
+* text=auto eol=lf
+
+# Windows-only scripts need CRLF to run correctly in cmd.exe and older PowerShell.
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# Binary files are never touched.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.pdf binary
+*.zip binary
+*.7z binary
+*.gz binary
+*.woff binary
+*.woff2 binary
